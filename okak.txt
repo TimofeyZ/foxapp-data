@@ -1,0 +1,4 @@
+forest: лес
+river: река
+mountain: гора
+ocean: океан
